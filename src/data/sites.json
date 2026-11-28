@@ -583965,5 +583965,479 @@
     "gearIds": [],
     "siteSpecificGear": [],
     "notes": "Coral condition and visibility vary significantly by season and recent rainfall. The fringing reef is closest to shore, making it ideal for shallow recreational dives and training. Part of Gandoca-Manzanillo Wildlife Refuge; check current regulations. Mixed reviews on coral health and marine life abundance, so conditions may differ from operator marketing claims. Local dive shops essential for current conditions and site selection."
+  },
+  {
+    "id": "malapascua-philippines-lighthouse-reef",
+    "slug": "malapascua-philippines-lighthouse-reef",
+    "locationId": "malapascua-philippines",
+    "name": "Lighthouse Reef",
+    "heroImageUrl": null,
+    "lat": 11.343,
+    "lng": 124.109,
+    "description": "Shallow coral garden at the northwest end of Malapascua Island, famous as one of the few reliable places to see mandarin fish in their natural mating display at dusk. Features colorful coral formations and abundant macro life.",
+    "depthRange": {
+      "min": 7,
+      "max": 10
+    },
+    "skillLevel": "open-water",
+    "diveTypes": [
+      "coral",
+      "macro"
+    ],
+    "species": [
+      {
+        "commonName": "Mandarin fish",
+        "scientificName": "Synchiropus splendidus",
+        "reliability": "seasonal",
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "commonName": "Seahorse",
+        "scientificName": "Hippocampus kuda",
+        "reliability": "seasonal",
+        "bestMonths": [
+          3,
+          4,
+          5,
+          11,
+          12
+        ]
+      },
+      {
+        "commonName": "Ghost pipefish",
+        "scientificName": "Solenostomus paradoxus",
+        "reliability": "seasonal",
+        "bestMonths": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "commonName": "Frogfish",
+        "scientificName": "Antennarius species",
+        "reliability": "seasonal",
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ]
+      }
+    ],
+    "conditionsByMonth": [
+      {
+        "month": 1,
+        "waterTempC": {
+          "min": 25,
+          "max": 26
+        },
+        "visibilityM": {
+          "min": 18,
+          "max": 23
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      },
+      {
+        "month": 2,
+        "waterTempC": {
+          "min": 25,
+          "max": 27
+        },
+        "visibilityM": {
+          "min": 20,
+          "max": 25
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      },
+      {
+        "month": 3,
+        "waterTempC": {
+          "min": 26,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 21,
+          "max": 25
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      },
+      {
+        "month": 4,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 20,
+          "max": 24
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "Rash guard or thin wetsuit"
+      },
+      {
+        "month": 5,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 19,
+          "max": 23
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Rash guard or thin wetsuit"
+      },
+      {
+        "month": 6,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 16,
+          "max": 20
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Rash guard"
+      },
+      {
+        "month": 7,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 15,
+          "max": 19
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "Rash guard"
+      },
+      {
+        "month": 8,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 15,
+          "max": 20
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "Rash guard"
+      },
+      {
+        "month": 9,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 15,
+          "max": 20
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "Rash guard"
+      },
+      {
+        "month": 10,
+        "waterTempC": {
+          "min": 26,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 17,
+          "max": 22
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      },
+      {
+        "month": 11,
+        "waterTempC": {
+          "min": 25,
+          "max": 27
+        },
+        "visibilityM": {
+          "min": 19,
+          "max": 24
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      },
+      {
+        "month": 12,
+        "waterTempC": {
+          "min": 25,
+          "max": 26
+        },
+        "visibilityM": {
+          "min": 18,
+          "max": 23
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or rash guard"
+      }
+    ],
+    "bestMonths": [
+      3,
+      4,
+      5
+    ],
+    "editorialRank": 55,
+    "getThere": "Fly to Mactan–Cebu International Airport (CEB); transfer ~4 hours by van to Maya port at the northern tip of Cebu, then take a 30-minute bangka crossing to Malapascua Island. Boats to Lighthouse Reef leave the island's dive shops; the site is a 5–15 minute outrigger boat ride to the northwest end of the island.",
+    "lodging": [],
+    "operators": [],
+    "gearIds": [],
+    "siteSpecificGear": [],
+    "notes": "Night dive site best visited at dusk to observe mandarin fish mating display. Use red lights only to avoid disturbing the fish. Dives typically start 30–45 minutes before sunset. Site is protected and strict protocols apply; comply with dive operator guidelines."
+  },
+  {
+    "id": "san-juan-puerto-rico-isla-verde-reef",
+    "slug": "san-juan-puerto-rico-isla-verde-reef",
+    "locationId": "san-juan-puerto-rico",
+    "name": "Isla Verde Reef Marine Reserve",
+    "heroImageUrl": null,
+    "lat": 18.4475,
+    "lng": -66.0147,
+    "description": "Protected marine reserve off the northeast coast near Carolina, featuring elkhorn and staghorn coral formations, sea turtle habitat, and diverse reef fish. Moderate currents and sedimentation challenges create an intermediate dive requiring good buoyancy control.",
+    "depthRange": {
+      "min": 5,
+      "max": 20
+    },
+    "skillLevel": "open-water",
+    "diveTypes": [
+      "coral",
+      "macro",
+      "geology"
+    ],
+    "species": [
+      {
+        "commonName": "Hawksbill Sea Turtle",
+        "scientificName": "Eretmochelys imbricata",
+        "reliability": "seasonal",
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "commonName": "Green Sea Turtle",
+        "scientificName": "Chelonia mydas",
+        "reliability": "seasonal",
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "commonName": "Great Barracuda",
+        "scientificName": "Sphyraena barracuda",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "Yellowtail Snapper",
+        "scientificName": "Ocyurus chrysurus",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "Elkhorn Coral",
+        "scientificName": "Acropora palmata",
+        "reliability": "year-round"
+      }
+    ],
+    "conditionsByMonth": [
+      {
+        "month": 1,
+        "waterTempC": {
+          "min": 26,
+          "max": 27
+        },
+        "visibilityM": {
+          "min": 12,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 2,
+        "waterTempC": {
+          "min": 26,
+          "max": 27
+        },
+        "visibilityM": {
+          "min": 12,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 3,
+        "waterTempC": {
+          "min": 26,
+          "max": 27
+        },
+        "visibilityM": {
+          "min": 12,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 4,
+        "waterTempC": {
+          "min": 27,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 16
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 5,
+        "waterTempC": {
+          "min": 27,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 14
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm wetsuit or shorty"
+      },
+      {
+        "month": 6,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 14
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "No suit or rash guard"
+      },
+      {
+        "month": 7,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 14
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "No suit or rash guard"
+      },
+      {
+        "month": 8,
+        "waterTempC": {
+          "min": 29,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 6,
+          "max": 12
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "No suit or rash guard"
+      },
+      {
+        "month": 9,
+        "waterTempC": {
+          "min": 29,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 6,
+          "max": 12
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "No suit or rash guard"
+      },
+      {
+        "month": 10,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 14
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm wetsuit or shorty"
+      },
+      {
+        "month": 11,
+        "waterTempC": {
+          "min": 27,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 16
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 12,
+        "waterTempC": {
+          "min": 27,
+          "max": 28
+        },
+        "visibilityM": {
+          "min": 12,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      }
+    ],
+    "bestMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "editorialRank": 72,
+    "getThere": "15 minutes by boat from Old San Juan or Cangrejos Marina in Carolina. Shore access via Isla Verde Beach, though waves and currents make boat entry preferable.",
+    "lodging": [],
+    "operators": [],
+    "gearIds": [],
+    "siteSpecificGear": [],
+    "notes": "Marine reserve with strict protections. Respect coral; sedimentation and pollution are ongoing challenges. Currents can be significant; check conditions locally. Leatherback turtles nest on nearby beaches but do not dive the reef itself."
   }
 ]
