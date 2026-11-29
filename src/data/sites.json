@@ -583996,7 +583996,8 @@
           10,
           11,
           12
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234299593/large.jpg"
       },
       {
         "commonName": "Seahorse",
@@ -584008,7 +584009,8 @@
           5,
           11,
           12
-        ]
+        ],
+        "imageUrl": "https://static.inaturalist.org/photos/357547273/large.jpg"
       },
       {
         "commonName": "Ghost pipefish",
@@ -584019,7 +584021,8 @@
           3,
           4,
           5
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229924098/large.jpg"
       },
       {
         "commonName": "Frogfish",
@@ -584033,7 +584036,8 @@
           5,
           11,
           12
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43767791/large.jpeg"
       }
     ],
     "conditionsByMonth": [
@@ -584237,7 +584241,8 @@
           7,
           8,
           9
-        ]
+        ],
+        "imageUrl": "https://static.inaturalist.org/photos/66880699/large.jpg"
       },
       {
         "commonName": "Green Sea Turtle",
@@ -584249,22 +584254,26 @@
           7,
           8,
           9
-        ]
+        ],
+        "imageUrl": "https://static.inaturalist.org/photos/177739424/large.jpg"
       },
       {
         "commonName": "Great Barracuda",
         "scientificName": "Sphyraena barracuda",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://static.inaturalist.org/photos/66556882/large.jpg"
       },
       {
         "commonName": "Yellowtail Snapper",
         "scientificName": "Ocyurus chrysurus",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524248843/large.jpg"
       },
       {
         "commonName": "Elkhorn Coral",
         "scientificName": "Acropora palmata",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/507415238/large.jpg"
       }
     ],
     "conditionsByMonth": [
