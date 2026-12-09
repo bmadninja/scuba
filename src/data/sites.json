@@ -584449,4 +584449,500 @@
     "siteSpecificGear": [],
     "notes": "Marine reserve with strict protections. Respect coral; sedimentation and pollution are ongoing challenges. Currents can be significant; check conditions locally. Leatherback turtles nest on nearby beaches but do not dive the reef itself."
   }
+,
+{
+  "id": "providenciales-turks-caicos-shark-hotel",
+  "slug": "providenciales-turks-caicos-shark-hotel",
+  "name": "Shark Hotel",
+  "locationId": "providenciales-turks-and-caicos",
+  "lat": 21.85,
+  "lng": -72.3,
+  "description": "A well-known reef and wall dive at Northwest Point Marine Park, Shark Hotel offers strong currents and excellent opportunities for pelagic species including reef sharks and groupers. The site features coral gardens and a dramatic wall drop-off.",
+  "depthRange": {
+    "min": 12,
+    "max": 35
+  },
+  "skillLevel": "advanced",
+  "diveTypes": [
+    "large-pelagics",
+    "coral",
+    "drift"
+  ],
+  "species": [
+    {
+      "commonName": "Caribbean reef shark",
+      "scientificName": "Carcharhinus perezi",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Nassau grouper",
+      "scientificName": "Epinephelus striatus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Yellowtail snapper",
+      "scientificName": "Ocyurus chrysurus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Great barracuda",
+      "scientificName": "Sphyraena barracuda",
+      "reliability": "seasonal",
+      "bestMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "commonName": "Tarpon",
+      "scientificName": "Megalops atlanticus",
+      "reliability": "seasonal",
+      "bestMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "commonName": "Spotted eagle ray",
+      "scientificName": "Aetobatus narinari",
+      "reliability": "seasonal",
+      "bestMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "conditionsByMonth": [
+    {
+      "month": 1,
+      "waterTempC": {
+        "min": 24,
+        "max": 26
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 2,
+      "waterTempC": {
+        "min": 24,
+        "max": 26
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 3,
+      "waterTempC": {
+        "min": 25,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 18,
+        "max": 30
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 4,
+      "waterTempC": {
+        "min": 26,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 35
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 5,
+      "waterTempC": {
+        "min": 27,
+        "max": 29
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 35
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 6,
+      "waterTempC": {
+        "min": 28,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 7,
+      "waterTempC": {
+        "min": 28,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 20
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 8,
+      "waterTempC": {
+        "min": 28,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 20
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 9,
+      "waterTempC": {
+        "min": 28,
+        "max": 29
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 20
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 10,
+      "waterTempC": {
+        "min": 27,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 12,
+        "max": 22
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 11,
+      "waterTempC": {
+        "min": 26,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 12,
+      "waterTempC": {
+        "min": 25,
+        "max": 26
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    }
+  ],
+  "bestMonths": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+  ],
+  "editorialRank": 72,
+  "getThere": "Fly to Providenciales Airport. 20-minute boat transfer to Northwest Point; most accessed via liveaboard or resort dive operators.",
+  "lodging": [],
+  "operators": [],
+  "gearIds": [],
+  "siteSpecificGear": [],
+  "heroImageUrl": null,
+  "notes": "Site is part of Northwest Point Marine Park. Currents can be strong; suitable for advanced divers. Best accessed during dry season months."
+}
+,
+{
+  "id": "similan-islands-thailand-three-trees",
+  "slug": "similan-islands-thailand-three-trees",
+  "name": "Three Trees",
+  "locationId": "similan-islands-thailand",
+  "lat": 8.68,
+  "lng": 97.57,
+  "description": "Named for three towering granite boulders on the northern tip of Similan Island 9, this sloping reef offers excellent macro photography opportunities and consistent encounters with reef sharks and groupers. The site features diverse coral gardens, with the sandy bottom plunging beyond 30 meters offering excitement for deeper explorations.",
+  "depthRange": {
+    "min": 5,
+    "max": 40
+  },
+  "skillLevel": "advanced",
+  "diveTypes": [
+    "large-pelagics",
+    "coral",
+    "geology",
+    "macro"
+  ],
+  "species": [
+    {
+      "commonName": "Blacktip reef shark",
+      "scientificName": "Carcharhinus melanopterus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Giant trevally",
+      "scientificName": "Caranx ignobilis",
+      "reliability": "seasonal",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "commonName": "Golden trevally",
+      "scientificName": "Gnathanodon speciosus",
+      "reliability": "seasonal",
+      "bestMonths": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ]
+    },
+    {
+      "commonName": "Yellow-edged grouper",
+      "scientificName": "Epinephelus flavolimbatus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Red-spotted coral grouper",
+      "scientificName": "Plectropomus leopardus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Moorish idol",
+      "scientificName": "Zanclus cornutus",
+      "reliability": "year-round"
+    }
+  ],
+  "conditionsByMonth": [
+    {
+      "month": 1,
+      "waterTempC": {
+        "min": 26,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 2,
+      "waterTempC": {
+        "min": 26,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 3,
+      "waterTempC": {
+        "min": 27,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 4,
+      "waterTempC": {
+        "min": 28,
+        "max": 29
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 20
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 5,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 15
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 6,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 15
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 7,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 15
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 8,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 20
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 9,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 10,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 30
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 11,
+      "waterTempC": {
+        "min": 28,
+        "max": 29
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 30
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 12,
+      "waterTempC": {
+        "min": 27,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    }
+  ],
+  "bestMonths": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "editorialRank": 70,
+  "getThere": "Fly to Phuket, Thailand. Boat from Khao Lak (1.5-2 hour speedboat or overnight liveaboard) to Similan Islands. Most divers access via resort day trips or multi-day liveaboard cruises.",
+  "lodging": [],
+  "operators": [],
+  "gearIds": [],
+  "siteSpecificGear": [],
+  "heroImageUrl": null,
+  "notes": "Site is located on northern tip of Similan Island 9. Best diving during November-March dry season when sea is calm. Liveaboard diving is most common access method. Some sources suggest periodic closures for coral protection."
+}
+
 ]
