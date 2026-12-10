@@ -584677,5 +584677,234 @@
     "gearIds": [],
     "siteSpecificGear": [],
     "notes": "Park closed May 16 to October 15 annually. Strong currents expected, especially around full/new moon. No permanent mooring\u2014confirm arrangements with local operators. Best visibility Dec-Apr, poor Jun-Sep during southwest monsoon."
-  }
+  },{
+  "id": "similan-islands-christmas-point",
+  "slug": "similan-islands-christmas-point",
+  "locationId": "similan-islands-thailand",
+  "name": "Christmas Point",
+  "heroImageUrl": null,
+  "lat": 8.6827,
+  "lng": 97.6417,
+  "description": "Boulder drift dive at Island 9 featuring massive granite formations, an arch at 24m depth, and vibrant Christmas tree worms. Advanced site with strong tidal currents and excellent visibility during dry season.",
+  "depthRange": {
+    "min": 10,
+    "max": 40
+  },
+  "skillLevel": "advanced",
+  "diveTypes": [
+    "geology",
+    "large-pelagics",
+    "coral"
+  ],
+  "species": [
+    {
+      "commonName": "Leopard shark",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "White-tip reef shark",
+      "reliability": "seasonal",
+      "bestMonths": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "commonName": "Napoleon wrasse",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Giant sweetlips",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Giant grouper",
+      "reliability": "seasonal",
+      "bestMonths": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "commonName": "Christmas tree worm",
+      "reliability": "year-round"
+    }
+  ],
+  "conditionsByMonth": [
+    {
+      "month": 1,
+      "waterTempC": {
+        "min": 26,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 25,
+        "max": 35
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 2,
+      "waterTempC": {
+        "min": 26,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 25,
+        "max": 35
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 3,
+      "waterTempC": {
+        "min": 27,
+        "max": 29
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 32
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 4,
+      "waterTempC": {
+        "min": 28,
+        "max": 32
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 28
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm wetsuit or tropical"
+    },
+    {
+      "month": 5,
+      "waterTempC": {
+        "min": 29,
+        "max": 32
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 15
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 6,
+      "waterTempC": {
+        "min": 29,
+        "max": 31
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 12
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 7,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 10
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 8,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 10
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 9,
+      "waterTempC": {
+        "min": 29,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 12
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 10,
+      "waterTempC": {
+        "min": 29,
+        "max": 31
+      },
+      "visibilityM": {
+        "min": 8,
+        "max": 15
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Park closed"
+    },
+    {
+      "month": 11,
+      "waterTempC": {
+        "min": 28,
+        "max": 30
+      },
+      "visibilityM": {
+        "min": 15,
+        "max": 25
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit"
+    },
+    {
+      "month": 12,
+      "waterTempC": {
+        "min": 26,
+        "max": 28
+      },
+      "visibilityM": {
+        "min": 20,
+        "max": 30
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3mm wetsuit"
+    }
+  ],
+  "bestMonths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "editorialRank": 78,
+  "getThere": "Nearest airport: Phuket International (HKT), 90km south. Transfer via speedboat or longtail from Khao Lak pier (45 min) or Phuket (90 min). Most divers join liveaboards departing from Khao Lak.",
+  "lodging": [],
+  "operators": [],
+  "gearIds": [],
+  "siteSpecificGear": [],
+  "notes": "Park closed May 16 to October 15 annually. Strong currents expected, especially around full/new moon. No permanent mooring—confirm arrangements with local operators. Best visibility Dec-Apr, poor Jun-Sep during southwest monsoon."
+}
+
 ]
