@@ -74550,5 +74550,66 @@
     "license": "cc-by-nc",
     "attribution": "(c) rinbow, some rights reserved (CC BY-NC)",
     "source": "inat-regional"
+  },
+  "similan-islands-thailand-koh-bon:manta birostris": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "manta birostris",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354756259/large.jpeg",
+    "taxonId": 623966,
+    "observationId": 201010844,
+    "license": "cc-by-nc",
+    "attribution": "(c) Marek Koszorek, some rights reserved (CC BY-NC)",
+    "source": "inat-regional"
+  },
+  "similan-islands-thailand-koh-bon:cheilinus undulatus": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "cheilinus undulatus",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199327909/large.jpeg",
+    "taxonId": 82355,
+    "observationId": 118003253,
+    "license": "cc-by-nc-nd",
+    "attribution": "(c) Gaell Mainguy, some rights reserved (CC BY-NC-ND)",
+    "source": "inat-regional"
+  },
+  "similan-islands-thailand-koh-bon:epinephelus fuscoguttatus": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "epinephelus fuscoguttatus",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/610914031/large.jpg",
+    "taxonId": 56559,
+    "observationId": 336208639,
+    "license": "cc-by-nc",
+    "attribution": "(c) Colin Marino, some rights reserved (CC BY-NC)",
+    "source": "inat-regional"
+  },
+  "similan-islands-thailand-koh-bon:caranx ignobilis": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "caranx ignobilis",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472034210/large.png",
+    "taxonId": 153280,
+    "observationId": 262821212,
+    "license": "cc-by-nc",
+    "attribution": "(c) Pauline Rico, some rights reserved (CC BY-NC)",
+    "source": "inat-regional"
+  },
+  "similan-islands-thailand-koh-bon:aetobatus narinari": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "aetobatus narinari",
+    "taxonId": 49297,
+    "matchedName": "Aetobatus narinari",
+    "matchedCommon": "Spotted Eagle Ray",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/195315918/large.jpg",
+    "license": "cc-by-nc-sa",
+    "attribution": "(c) michel candel, some rights reserved (CC BY-NC-SA)",
+    "source": "inat-taxa"
+  },
+  "similan-islands-thailand-koh-bon:platax orbicularis": {
+    "siteSlug": "similan-islands-thailand-koh-bon",
+    "speciesKey": "platax orbicularis",
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/416949780/large.jpg",
+    "taxonId": 69858,
+    "observationId": 234533951,
+    "license": "cc-by-nc",
+    "attribution": "(c) Frederik Lerouge, some rights reserved (CC BY-NC)",
+    "source": "inat-regional"
   }
 }
