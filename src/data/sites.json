@@ -584448,248 +584448,252 @@
     "gearIds": [],
     "siteSpecificGear": [],
     "notes": "Marine reserve with strict protections. Respect coral; sedimentation and pollution are ongoing challenges. Currents can be significant; check conditions locally. Leatherback turtles nest on nearby beaches but do not dive the reef itself."
-  }
-,
-{
-  "id": "similan-islands-thailand-koh-bon",
-  "slug": "similan-islands-thailand-koh-bon",
-  "locationId": "similan-islands-thailand",
-  "name": "Koh Bon",
-  "heroImageUrl": null,
-  "lat": 8.827819,
-  "lng": 97.795698,
-  "description": "A granite pinnacle at the northern end of the Similan Islands, famed as a feeding site for manta rays and a premier destination for pelagic encounters. Strong currents and abundant soft coral attract experienced divers seeking mantas and schooling fish.",
-  "depthRange": {
-    "min": 18,
-    "max": 40
   },
-  "skillLevel": "advanced",
-  "diveTypes": [
-    "large-pelagics",
-    "coral",
-    "geology",
-    "drift"
-  ],
-  "species": [
-    {
-      "commonName": "Manta ray",
-      "scientificName": "Manta birostris",
-      "reliability": "seasonal",
-      "bestMonths": [
-        1,
-        2,
-        3,
-        4
-      ]
+  {
+    "id": "similan-islands-thailand-koh-bon",
+    "slug": "similan-islands-thailand-koh-bon",
+    "locationId": "similan-islands-thailand",
+    "name": "Koh Bon",
+    "heroImageUrl": null,
+    "lat": 8.827819,
+    "lng": 97.795698,
+    "description": "A granite pinnacle at the northern end of the Similan Islands, famed as a feeding site for manta rays and a premier destination for pelagic encounters. Strong currents and abundant soft coral attract experienced divers seeking mantas and schooling fish.",
+    "depthRange": {
+      "min": 18,
+      "max": 40
     },
-    {
-      "commonName": "Napoleon wrasse",
-      "scientificName": "Cheilinus undulatus",
-      "reliability": "year-round"
-    },
-    {
-      "commonName": "Brown-marbled grouper",
-      "scientificName": "Epinephelus fuscoguttatus",
-      "reliability": "year-round"
-    },
-    {
-      "commonName": "Giant trevally",
-      "scientificName": "Caranx ignobilis",
-      "reliability": "seasonal",
-      "bestMonths": [
-        2,
-        3,
-        4
-      ]
-    },
-    {
-      "commonName": "Spotted eagle ray",
-      "scientificName": "Aetobatus narinari",
-      "reliability": "seasonal",
-      "bestMonths": [
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    {
-      "commonName": "Orbicular batfish",
-      "scientificName": "Platax orbicularis",
-      "reliability": "year-round"
-    }
-  ],
-  "conditionsByMonth": [
-    {
-      "month": 1,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
+    "skillLevel": "advanced",
+    "diveTypes": [
+      "large-pelagics",
+      "coral",
+      "geology",
+      "drift"
+    ],
+    "species": [
+      {
+        "commonName": "Manta ray",
+        "scientificName": "Manta birostris",
+        "reliability": "seasonal",
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354756259/large.jpeg"
       },
-      "visibilityM": {
-        "min": 20,
-        "max": 30
+      {
+        "commonName": "Napoleon wrasse",
+        "scientificName": "Cheilinus undulatus",
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199327909/large.jpeg"
       },
-      "currentStrength": "mild",
-      "suitRecommendation": "3mm wetsuit or shorty"
-    },
-    {
-      "month": 2,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
+      {
+        "commonName": "Brown-marbled grouper",
+        "scientificName": "Epinephelus fuscoguttatus",
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/610914031/large.jpg"
       },
-      "visibilityM": {
-        "min": 20,
-        "max": 30
+      {
+        "commonName": "Giant trevally",
+        "scientificName": "Caranx ignobilis",
+        "reliability": "seasonal",
+        "bestMonths": [
+          2,
+          3,
+          4
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472034210/large.png"
       },
-      "currentStrength": "mild",
-      "suitRecommendation": "3mm wetsuit or shorty"
-    },
-    {
-      "month": 3,
-      "waterTempC": {
-        "min": 28,
-        "max": 30
+      {
+        "commonName": "Spotted eagle ray",
+        "scientificName": "Aetobatus narinari",
+        "reliability": "seasonal",
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/195315918/large.jpg"
       },
-      "visibilityM": {
-        "min": 15,
-        "max": 25
+      {
+        "commonName": "Orbicular batfish",
+        "scientificName": "Platax orbicularis",
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/416949780/large.jpg"
+      }
+    ],
+    "conditionsByMonth": [
+      {
+        "month": 1,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 20,
+          "max": 30
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or shorty"
       },
-      "currentStrength": "moderate",
-      "suitRecommendation": "3mm wetsuit"
-    },
-    {
-      "month": 4,
-      "waterTempC": {
-        "min": 28,
-        "max": 31
+      {
+        "month": 2,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 20,
+          "max": 30
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or shorty"
       },
-      "visibilityM": {
-        "min": 5,
-        "max": 10
+      {
+        "month": 3,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 15,
+          "max": 25
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm wetsuit"
       },
-      "currentStrength": "moderate",
-      "suitRecommendation": "3mm wetsuit"
-    },
-    {
-      "month": 5,
-      "waterTempC": {
-        "min": 28,
-        "max": 31
+      {
+        "month": 4,
+        "waterTempC": {
+          "min": 28,
+          "max": 31
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm wetsuit"
       },
-      "visibilityM": {
-        "min": 5,
-        "max": 15
+      {
+        "month": 5,
+        "waterTempC": {
+          "min": 28,
+          "max": 31
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 15
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Park closes May 15"
       },
-      "currentStrength": "strong",
-      "suitRecommendation": "Park closes May 15"
-    },
-    {
-      "month": 6,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
+      {
+        "month": 6,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 8
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Site closed - monsoon season"
       },
-      "visibilityM": {
-        "min": 2,
-        "max": 8
+      {
+        "month": 7,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 8
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Site closed - monsoon season"
       },
-      "currentStrength": "strong",
-      "suitRecommendation": "Site closed - monsoon season"
-    },
-    {
-      "month": 7,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
+      {
+        "month": 8,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 8
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Site closed - monsoon season"
       },
-      "visibilityM": {
-        "min": 2,
-        "max": 8
+      {
+        "month": 9,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 8
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Site closed - monsoon season"
       },
-      "currentStrength": "strong",
-      "suitRecommendation": "Site closed - monsoon season"
-    },
-    {
-      "month": 8,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
+      {
+        "month": 10,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "strong",
+        "suitRecommendation": "Park opens October 15"
       },
-      "visibilityM": {
-        "min": 2,
-        "max": 8
+      {
+        "month": 11,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 15,
+          "max": 25
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
       },
-      "currentStrength": "strong",
-      "suitRecommendation": "Site closed - monsoon season"
-    },
-    {
-      "month": 9,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
-      },
-      "visibilityM": {
-        "min": 2,
-        "max": 8
-      },
-      "currentStrength": "strong",
-      "suitRecommendation": "Site closed - monsoon season"
-    },
-    {
-      "month": 10,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
-      },
-      "visibilityM": {
-        "min": 5,
-        "max": 10
-      },
-      "currentStrength": "strong",
-      "suitRecommendation": "Park opens October 15"
-    },
-    {
-      "month": 11,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
-      },
-      "visibilityM": {
-        "min": 15,
-        "max": 25
-      },
-      "currentStrength": "mild",
-      "suitRecommendation": "3mm wetsuit"
-    },
-    {
-      "month": 12,
-      "waterTempC": {
-        "min": 27,
-        "max": 29
-      },
-      "visibilityM": {
-        "min": 20,
-        "max": 30
-      },
-      "currentStrength": "mild",
-      "suitRecommendation": "3mm wetsuit or shorty"
-    }
-  ],
-  "bestMonths": [
-    1,
-    2,
-    3,
-    4
-  ],
-  "editorialRank": 78,
-  "getThere": "Access only by boat. Most common via 3-7 day liveaboard from Khao Lak or Phuket (Thap Lamu pier). Day trips (2 dives) available from Khao Lak on set weekdays (Wednesday, Sunday) November-May, 80+ minutes by speedboat. No landing on Koh Bon itself; all diving from live-aboard or day boat.",
-  "lodging": [],
-  "operators": [],
-  "gearIds": [],
-  "siteSpecificGear": [],
-  "notes": "Koh Bon is Island 10 in the Similan chain, also called Ko Talu. The site is renowned as a manta ray feeding/aggregation site; sightings peak February-April but have become less predictable in recent years. The bay offers calmer conditions (5-15m avg depth, mild currents) suitable for less experienced divers, while exposed pinnacles drop to 35-40m+ with strong currents and require advanced skills. Best accessed via liveaboard for early morning and evening dives when mantas are most active. Park closed May 15 to October 15 each year."
-}
-
+      {
+        "month": 12,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 20,
+          "max": 30
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit or shorty"
+      }
+    ],
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "editorialRank": 78,
+    "getThere": "Access only by boat. Most common via 3-7 day liveaboard from Khao Lak or Phuket (Thap Lamu pier). Day trips (2 dives) available from Khao Lak on set weekdays (Wednesday, Sunday) November-May, 80+ minutes by speedboat. No landing on Koh Bon itself; all diving from live-aboard or day boat.",
+    "lodging": [],
+    "operators": [],
+    "gearIds": [],
+    "siteSpecificGear": [],
+    "notes": "Koh Bon is Island 10 in the Similan chain, also called Ko Talu. The site is renowned as a manta ray feeding/aggregation site; sightings peak February-April but have become less predictable in recent years. The bay offers calmer conditions (5-15m avg depth, mild currents) suitable for less experienced divers, while exposed pinnacles drop to 35-40m+ with strong currents and require advanced skills. Best accessed via liveaboard for early morning and evening dives when mantas are most active. Park closed May 15 to October 15 each year."
+  }
 ]
