@@ -584696,4 +584696,492 @@
     "siteSpecificGear": [],
     "notes": "Koh Bon is Island 10 in the Similan chain, also called Ko Talu. The site is renowned as a manta ray feeding/aggregation site; sightings peak February-April but have become less predictable in recent years. The bay offers calmer conditions (5-15m avg depth, mild currents) suitable for less experienced divers, while exposed pinnacles drop to 35-40m+ with strong currents and require advanced skills. Best accessed via liveaboard for early morning and evening dives when mantas are most active. Park closed May 15 to October 15 each year."
   }
+,
+  {
+    "id": "mabul-malaysia-eel-garden",
+    "slug": "mabul-malaysia-eel-garden",
+    "locationId": "mabul-malaysia",
+    "name": "Eel Garden",
+    "heroImageUrl": null,
+    "lat": 4.228,
+    "lng": 118.609,
+    "description": "A stunning shallow muck dive site famed for its thriving populations of garden eels poking from sandy seabeds, plus frogfish, ribbon eels, and mantis shrimp. Perfect for macro photography and observing the quirky critters of a healthy tropical ecosystem.",
+    "depthRange": {
+      "min": 5,
+      "max": 25
+    },
+    "skillLevel": "open-water",
+    "diveTypes": [
+      "macro",
+      "geology"
+    ],
+    "species": [
+      {
+        "commonName": "Spotted Garden Eel",
+        "scientificName": "Heteroconger hassi",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "Blue Ribbon Eel",
+        "scientificName": "Rhinomuraena quaesita",
+        "reliability": "seasonal",
+        "bestMonths": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "commonName": "Painted Frogfish",
+        "scientificName": "Antennarius pictus",
+        "reliability": "seasonal",
+        "bestMonths": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "commonName": "Peacock Mantis Shrimp",
+        "scientificName": "Odontodactylus scyllarus",
+        "reliability": "seasonal",
+        "bestMonths": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "commonName": "Gobies",
+        "scientificName": "Gobiidae",
+        "reliability": "year-round"
+      }
+    ],
+    "conditionsByMonth": [
+      {
+        "month": 1,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm tropical or shorty wetsuit"
+      },
+      {
+        "month": 2,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm tropical or shorty wetsuit"
+      },
+      {
+        "month": 3,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 15
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or 3mm"
+      },
+      {
+        "month": 4,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 5,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 6,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 7,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 8,
+        "waterTempC": {
+          "min": 28,
+          "max": 30
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 9,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 10,
+          "max": 18
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit or shorty"
+      },
+      {
+        "month": 10,
+        "waterTempC": {
+          "min": 28,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 8,
+          "max": 15
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "Tropical wetsuit"
+      },
+      {
+        "month": 11,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm tropical or shorty wetsuit"
+      },
+      {
+        "month": 12,
+        "waterTempC": {
+          "min": 27,
+          "max": 29
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 10
+        },
+        "currentStrength": "moderate",
+        "suitRecommendation": "3mm tropical or shorty wetsuit"
+      }
+    ],
+    "bestMonths": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "editorialRank": 72,
+    "getThere": "Fly to Tawau International Airport (TWT), 90 minutes drive to Semporna town, 45-minute speedboat ride to Mabul Island, then 15-20 minutes by speedboat to Eel Garden. Most divers stay at Mabul resorts.",
+    "lodging": [],
+    "operators": [],
+    "gearIds": [],
+    "siteSpecificGear": [],
+    "notes": "Excellent macro diving site; visibility varies seasonally. Best visited March-October outside the monsoon. Requires good buoyancy control for muck diving. Local guides highly recommended to spot small critters. Calm conditions typical year-round."
+  },
+  {
+    "id": "hranice-abyss-czech-republic-opatovice-quarry",
+    "slug": "hranice-abyss-czech-republic-opatovice-quarry",
+    "locationId": "hranice-abyss-czech-republic",
+    "name": "Opatovice Quarry",
+    "heroImageUrl": null,
+    "lat": 49.51,
+    "lng": 17.74,
+    "description": "Flooded limestone quarry near Opatovice with crystal-clear freshwater and submerged mining equipment including excavators and pump structures. This accessible advanced dive site showcases industrial archaeology at depth, surrounded by forested banks and exposed limestone walls.",
+    "depthRange": {
+      "min": 15,
+      "max": 37
+    },
+    "skillLevel": "advanced",
+    "diveTypes": [
+      "geology",
+      "wrecks",
+      "macro"
+    ],
+    "species": [
+      {
+        "commonName": "European pike",
+        "scientificName": "Esox lucius",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "European perch",
+        "scientificName": "Perca fluviatilis",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "Common carp",
+        "scientificName": "Cyprinus carpio",
+        "reliability": "seasonal",
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "commonName": "Brown trout",
+        "scientificName": "Salmo trutta",
+        "reliability": "seasonal",
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ]
+      },
+      {
+        "commonName": "Freshwater mussel",
+        "scientificName": "Unio tumidus",
+        "reliability": "year-round"
+      },
+      {
+        "commonName": "Signal crayfish",
+        "scientificName": "Pacifastacus leniusculus",
+        "reliability": "rare"
+      }
+    ],
+    "conditionsByMonth": [
+      {
+        "month": 1,
+        "waterTempC": {
+          "min": 1,
+          "max": 3
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 4
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "7mm full suit, hood, gloves"
+      },
+      {
+        "month": 2,
+        "waterTempC": {
+          "min": 1,
+          "max": 3
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 4
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "7mm full suit, hood, gloves"
+      },
+      {
+        "month": 3,
+        "waterTempC": {
+          "min": 2,
+          "max": 4
+        },
+        "visibilityM": {
+          "min": 3,
+          "max": 5
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "7mm full suit, hood"
+      },
+      {
+        "month": 4,
+        "waterTempC": {
+          "min": 4,
+          "max": 8
+        },
+        "visibilityM": {
+          "min": 4,
+          "max": 6
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "5mm full suit"
+      },
+      {
+        "month": 5,
+        "waterTempC": {
+          "min": 10,
+          "max": 14
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 7
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "3mm wetsuit or shorty"
+      },
+      {
+        "month": 6,
+        "waterTempC": {
+          "min": 15,
+          "max": 18
+        },
+        "visibilityM": {
+          "min": 6,
+          "max": 8
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 7,
+        "waterTempC": {
+          "min": 18,
+          "max": 22
+        },
+        "visibilityM": {
+          "min": 6,
+          "max": 8
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "2mm wetsuit or rash guard"
+      },
+      {
+        "month": 8,
+        "waterTempC": {
+          "min": 18,
+          "max": 22
+        },
+        "visibilityM": {
+          "min": 6,
+          "max": 8
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "2mm wetsuit or rash guard"
+      },
+      {
+        "month": 9,
+        "waterTempC": {
+          "min": 15,
+          "max": 18
+        },
+        "visibilityM": {
+          "min": 5,
+          "max": 7
+        },
+        "currentStrength": "mild",
+        "suitRecommendation": "3mm wetsuit"
+      },
+      {
+        "month": 10,
+        "waterTempC": {
+          "min": 10,
+          "max": 14
+        },
+        "visibilityM": {
+          "min": 4,
+          "max": 6
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "5mm full suit"
+      },
+      {
+        "month": 11,
+        "waterTempC": {
+          "min": 5,
+          "max": 8
+        },
+        "visibilityM": {
+          "min": 3,
+          "max": 5
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "7mm full suit, hood"
+      },
+      {
+        "month": 12,
+        "waterTempC": {
+          "min": 2,
+          "max": 4
+        },
+        "visibilityM": {
+          "min": 2,
+          "max": 4
+        },
+        "currentStrength": "none",
+        "suitRecommendation": "7mm full suit, hood, gloves"
+      }
+    ],
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "editorialRank": 55,
+    "getThere": "Fly into Prague Václav Havel Airport or Ostrava Leos Janacek Airport. Drive southeast to Hranice/Přerov region (3-4 hours from Prague). Opatovice Quarry is 6 km from Hranice. Local diving clubs operate from the area; arrange transfers through your dive operator.",
+    "lodging": [],
+    "operators": [],
+    "gearIds": [],
+    "siteSpecificGear": [],
+    "notes": "Access via 300m walk from wastewater treatment plant parking. Diving at own risk; check with local authorities for current access restrictions. Czech diving license typically required. Contact local dive clubs for permits and current conditions."
+  }
 ]
