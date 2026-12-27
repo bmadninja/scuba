@@ -584695,8 +584695,7 @@
     "gearIds": [],
     "siteSpecificGear": [],
     "notes": "Koh Bon is Island 10 in the Similan chain, also called Ko Talu. The site is renowned as a manta ray feeding/aggregation site; sightings peak February-April but have become less predictable in recent years. The bay offers calmer conditions (5-15m avg depth, mild currents) suitable for less experienced divers, while exposed pinnacles drop to 35-40m+ with strong currents and require advanced skills. Best accessed via liveaboard for early morning and evening dives when mantas are most active. Park closed May 15 to October 15 each year."
-  }
-,
+  },
   {
     "id": "mabul-malaysia-eel-garden",
     "slug": "mabul-malaysia-eel-garden",
@@ -584719,7 +584718,8 @@
       {
         "commonName": "Spotted Garden Eel",
         "scientificName": "Heteroconger hassi",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/715593018/large.jpg"
       },
       {
         "commonName": "Blue Ribbon Eel",
@@ -584734,7 +584734,8 @@
           8,
           9,
           10
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/481505414/large.jpg"
       },
       {
         "commonName": "Painted Frogfish",
@@ -584749,7 +584750,8 @@
           8,
           9,
           10
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/304102615/large.jpg"
       },
       {
         "commonName": "Peacock Mantis Shrimp",
@@ -584764,12 +584766,14 @@
           8,
           9,
           10
-        ]
+        ],
+        "imageUrl": "https://static.inaturalist.org/photos/55768/large.jpg"
       },
       {
         "commonName": "Gobies",
         "scientificName": "Gobiidae",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447571117/large.jpeg"
       }
     ],
     "conditionsByMonth": [
@@ -584971,12 +584975,14 @@
       {
         "commonName": "European pike",
         "scientificName": "Esox lucius",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://static.inaturalist.org/photos/148608353/large.jpg"
       },
       {
         "commonName": "European perch",
         "scientificName": "Perca fluviatilis",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776601541/large.jpg"
       },
       {
         "commonName": "Common carp",
@@ -584987,7 +584993,8 @@
           7,
           8,
           9
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/730124771/large.jpg"
       },
       {
         "commonName": "Brown trout",
@@ -584999,17 +585006,20 @@
           6,
           9,
           10
-        ]
+        ],
+        "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754531248/large.jpg"
       },
       {
         "commonName": "Freshwater mussel",
         "scientificName": "Unio tumidus",
-        "reliability": "year-round"
+        "reliability": "year-round",
+        "imageUrl": "https://static.inaturalist.org/photos/388565372/large.jpg"
       },
       {
         "commonName": "Signal crayfish",
         "scientificName": "Pacifastacus leniusculus",
-        "reliability": "rare"
+        "reliability": "rare",
+        "imageUrl": "https://static.inaturalist.org/photos/561410558/large.jpg"
       }
     ],
     "conditionsByMonth": [
