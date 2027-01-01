@@ -585194,4 +585194,240 @@
     "siteSpecificGear": [],
     "notes": "Access via 300m walk from wastewater treatment plant parking. Diving at own risk; check with local authorities for current access restrictions. Czech diving license typically required. Contact local dive clubs for permits and current conditions."
   }
+,
+{
+  "id": "secca-di-apani-italy",
+  "slug": "secca-di-apani-italy",
+  "locationId": "torre-guaceto-italy",
+  "name": "Secca di Apani",
+  "heroImageUrl": null,
+  "lat": 40.65,
+  "lng": 17.85,
+  "description": "Terraced gorgonian reef descending 18-32m off Brindisi. Red gorgonian colonies create stunning gardens where amberjacks and groupers patrol the seabed. An advanced technical reef requiring full certification.",
+  "depthRange": {
+    "min": 18,
+    "max": 32
+  },
+  "skillLevel": "advanced",
+  "diveTypes": [
+    "coral",
+    "large-pelagics",
+    "geology"
+  ],
+  "species": [
+    {
+      "commonName": "Red Gorgonian",
+      "scientificName": "Paramuricea clavata",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "Greater Amberjack",
+      "scientificName": "Seriola dumerili",
+      "reliability": "seasonal",
+      "bestMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "commonName": "Dusky Grouper",
+      "scientificName": "Epinephelus marginatus",
+      "reliability": "year-round"
+    },
+    {
+      "commonName": "European Barracuda",
+      "scientificName": "Sphyraena sphyraena",
+      "reliability": "seasonal",
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "commonName": "White Grouper",
+      "scientificName": "Epinephelus aeneus",
+      "reliability": "year-round"
+    }
+  ],
+  "conditionsByMonth": [
+    {
+      "month": 1,
+      "waterTempC": {
+        "min": 13,
+        "max": 15
+      },
+      "visibilityM": {
+        "min": 3,
+        "max": 6
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "Cold water suit 5mm+. Moderate to strong current. Poor visibility. Experienced divers only."
+    },
+    {
+      "month": 2,
+      "waterTempC": {
+        "min": 13,
+        "max": 15
+      },
+      "visibilityM": {
+        "min": 3,
+        "max": 7
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "Cold water suit 5mm+. Moderate current. Limited visibility. Experienced divers only."
+    },
+    {
+      "month": 3,
+      "waterTempC": {
+        "min": 14,
+        "max": 17
+      },
+      "visibilityM": {
+        "min": 5,
+        "max": 10
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "Cold water suit 5mm. Moderate current. Fair visibility. Experienced divers."
+    },
+    {
+      "month": 4,
+      "waterTempC": {
+        "min": 16,
+        "max": 19
+      },
+      "visibilityM": {
+        "min": 8,
+        "max": 12
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3-5mm suit. Moderate current. Good visibility. Excellent time to visit."
+    },
+    {
+      "month": 5,
+      "waterTempC": {
+        "min": 20,
+        "max": 23
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 15
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm suit or skin. Mild current. Excellent visibility. Prime diving season."
+    },
+    {
+      "month": 6,
+      "waterTempC": {
+        "min": 23,
+        "max": 25
+      },
+      "visibilityM": {
+        "min": 12,
+        "max": 18
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "2-3mm suit. Mild current. Excellent visibility and warmth. Peak season."
+    },
+    {
+      "month": 7,
+      "waterTempC": {
+        "min": 25,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 12,
+        "max": 18
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "2mm suit. Calm conditions. Excellent visibility and warmth. Warmest month."
+    },
+    {
+      "month": 8,
+      "waterTempC": {
+        "min": 25,
+        "max": 27
+      },
+      "visibilityM": {
+        "min": 11,
+        "max": 16
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "2-3mm suit. Mild current. Excellent visibility and warmth. Peak season."
+    },
+    {
+      "month": 9,
+      "waterTempC": {
+        "min": 23,
+        "max": 25
+      },
+      "visibilityM": {
+        "min": 10,
+        "max": 14
+      },
+      "currentStrength": "mild",
+      "suitRecommendation": "3mm suit. Mild current. Very good visibility. Good diving season."
+    },
+    {
+      "month": 10,
+      "waterTempC": {
+        "min": 20,
+        "max": 22
+      },
+      "visibilityM": {
+        "min": 8,
+        "max": 12
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "3-5mm suit. Moderate current. Good visibility. Cooling but pleasant."
+    },
+    {
+      "month": 11,
+      "waterTempC": {
+        "min": 17,
+        "max": 19
+      },
+      "visibilityM": {
+        "min": 6,
+        "max": 10
+      },
+      "currentStrength": "moderate",
+      "suitRecommendation": "5mm suit. Moderate current. Fair visibility. Cooler conditions."
+    },
+    {
+      "month": 12,
+      "waterTempC": {
+        "min": 14,
+        "max": 16
+      },
+      "visibilityM": {
+        "min": 4,
+        "max": 8
+      },
+      "currentStrength": "strong",
+      "suitRecommendation": "5mm suit. Strong current possible. Poor visibility. Challenging conditions."
+    }
+  ],
+  "bestMonths": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "editorialRank": 72,
+  "getThere": "From Torre Guaceto, head to Brindisi port (25km south). Secca di Apani is reached by boat from Brindisi with licensed dive operators offering scheduled dives to this offshore gorgonian reef.",
+  "lodging": [],
+  "operators": [],
+  "gearIds": [],
+  "siteSpecificGear": [],
+  "notes": null
+}
+
 ]
