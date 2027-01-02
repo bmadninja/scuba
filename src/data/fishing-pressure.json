@@ -1,6 +1,6 @@
 {
   "_comment": "Apparent fishing-effort hours within 50km of each location, from Global Fishing Watch. Built by scripts/fetch-fishing-pressure.mjs. Only locations with successful API responses are written here. Locations missing from this file render no fishing-pressure block.",
-  "lastBuiltAt": "2027-01-01",
+  "lastBuiltAt": "2027-01-02",
   "radiusKm": 50,
   "records": [
     {
@@ -40,7 +40,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -80,7 +80,7 @@
           "fishingHours": 2
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -120,7 +120,7 @@
           "fishingHours": 57
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -160,7 +160,7 @@
           "fishingHours": 207
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -200,7 +200,7 @@
           "fishingHours": 25
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -240,7 +240,7 @@
           "fishingHours": 220
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -280,7 +280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -320,7 +320,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -360,7 +360,7 @@
           "fishingHours": 14
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -400,7 +400,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -440,7 +440,7 @@
           "fishingHours": 473
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -448,7 +448,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 22133
+        "fishingHours": 22261
       },
       "historical": {
         "year": 2022,
@@ -477,10 +477,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 22133
+          "fishingHours": 22261
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -520,7 +520,7 @@
           "fishingHours": 790
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -560,7 +560,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -600,7 +600,7 @@
           "fishingHours": 7
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -640,7 +640,7 @@
           "fishingHours": 12
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -680,7 +680,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -688,7 +688,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 46405
+        "fishingHours": 46493
       },
       "historical": {
         "year": 2022,
@@ -717,10 +717,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 46405
+          "fishingHours": 46493
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -728,7 +728,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 109167
+        "fishingHours": 109353
       },
       "historical": {
         "year": 2022,
@@ -757,10 +757,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 109167
+          "fishingHours": 109353
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -768,7 +768,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 48333
+        "fishingHours": 48564
       },
       "historical": {
         "year": 2022,
@@ -797,10 +797,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 48333
+          "fishingHours": 48564
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -808,7 +808,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 9712
+        "fishingHours": 9758
       },
       "historical": {
         "year": 2022,
@@ -837,10 +837,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 9712
+          "fishingHours": 9758
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -848,7 +848,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8886
+        "fishingHours": 8889
       },
       "historical": {
         "year": 2022,
@@ -877,10 +877,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8886
+          "fishingHours": 8889
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -888,7 +888,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 249759
+        "fishingHours": 250562
       },
       "historical": {
         "year": 2022,
@@ -917,10 +917,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 249759
+          "fishingHours": 250562
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -960,7 +960,7 @@
           "fishingHours": 22156
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1000,7 +1000,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1040,7 +1040,7 @@
           "fishingHours": 263
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1048,7 +1048,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 47898
+        "fishingHours": 48055
       },
       "historical": {
         "year": 2022,
@@ -1077,10 +1077,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 47898
+          "fishingHours": 48055
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1088,7 +1088,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1937
+        "fishingHours": 1945
       },
       "historical": {
         "year": 2022,
@@ -1117,10 +1117,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1937
+          "fishingHours": 1945
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1160,7 +1160,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1200,7 +1200,7 @@
           "fishingHours": 152
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1240,7 +1240,7 @@
           "fishingHours": 638
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1280,7 +1280,7 @@
           "fishingHours": 29
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1320,7 +1320,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1360,7 +1360,7 @@
           "fishingHours": 19
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1400,7 +1400,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1440,7 +1440,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1480,7 +1480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1520,7 +1520,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1560,7 +1560,7 @@
           "fishingHours": 765
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1568,7 +1568,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 5306
+        "fishingHours": 5308
       },
       "historical": {
         "year": 2022,
@@ -1597,10 +1597,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 5306
+          "fishingHours": 5308
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1640,7 +1640,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1648,7 +1648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 3061
+        "fishingHours": 3073
       },
       "historical": {
         "year": 2022,
@@ -1677,10 +1677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 3061
+          "fishingHours": 3073
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1720,7 +1720,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1760,7 +1760,7 @@
           "fishingHours": 410
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1800,7 +1800,7 @@
           "fishingHours": 765
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1840,7 +1840,7 @@
           "fishingHours": 530
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1880,7 +1880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1888,7 +1888,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 235
+        "fishingHours": 237
       },
       "historical": {
         "year": 2022,
@@ -1917,10 +1917,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 235
+          "fishingHours": 237
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -1960,7 +1960,7 @@
           "fishingHours": 5
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2000,7 +2000,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2040,7 +2040,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2080,7 +2080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2120,7 +2120,7 @@
           "fishingHours": 1731
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2160,7 +2160,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2200,7 +2200,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2240,7 +2240,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2280,7 +2280,7 @@
           "fishingHours": 1
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2320,7 +2320,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2360,7 +2360,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2400,7 +2400,7 @@
           "fishingHours": 198
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2440,7 +2440,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2480,7 +2480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2520,7 +2520,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2560,7 +2560,7 @@
           "fishingHours": 583
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2600,7 +2600,7 @@
           "fishingHours": 583
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2640,7 +2640,7 @@
           "fishingHours": 22
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2648,7 +2648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 19985
+        "fishingHours": 20021
       },
       "historical": {
         "year": 2022,
@@ -2677,10 +2677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 19985
+          "fishingHours": 20021
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2720,7 +2720,7 @@
           "fishingHours": 1064
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2760,7 +2760,7 @@
           "fishingHours": 374
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2800,7 +2800,7 @@
           "fishingHours": 11
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2840,7 +2840,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2880,7 +2880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2920,7 +2920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -2960,7 +2960,7 @@
           "fishingHours": 38
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3000,7 +3000,7 @@
           "fishingHours": 10
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3040,7 +3040,7 @@
           "fishingHours": 548
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3080,7 +3080,7 @@
           "fishingHours": 2573
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3120,7 +3120,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3160,7 +3160,7 @@
           "fishingHours": 151
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3200,7 +3200,7 @@
           "fishingHours": 221
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3240,7 +3240,7 @@
           "fishingHours": 101
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3280,7 +3280,7 @@
           "fishingHours": 845
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3320,7 +3320,7 @@
           "fishingHours": 4
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3360,7 +3360,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3400,7 +3400,7 @@
           "fishingHours": 481
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3440,7 +3440,7 @@
           "fishingHours": 44
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3480,7 +3480,7 @@
           "fishingHours": 40
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3520,7 +3520,7 @@
           "fishingHours": 67
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3560,7 +3560,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3600,7 +3600,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3640,7 +3640,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3680,7 +3680,7 @@
           "fishingHours": 76
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3720,7 +3720,7 @@
           "fishingHours": 6
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3760,7 +3760,7 @@
           "fishingHours": 212
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3800,7 +3800,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3808,7 +3808,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 37203
+        "fishingHours": 37370
       },
       "historical": {
         "year": 2022,
@@ -3837,10 +3837,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 37203
+          "fishingHours": 37370
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3880,7 +3880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3888,7 +3888,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 40051
+        "fishingHours": 40088
       },
       "historical": {
         "year": 2022,
@@ -3917,10 +3917,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 40051
+          "fishingHours": 40088
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -3928,7 +3928,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 15292
+        "fishingHours": 15293
       },
       "historical": {
         "year": 2022,
@@ -3957,10 +3957,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 15292
+          "fishingHours": 15293
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4000,7 +4000,7 @@
           "fishingHours": 1120
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4008,7 +4008,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 17727
+        "fishingHours": 17833
       },
       "historical": {
         "year": 2022,
@@ -4037,10 +4037,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 17727
+          "fishingHours": 17833
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4048,7 +4048,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 54360
+        "fishingHours": 54422
       },
       "historical": {
         "year": 2022,
@@ -4077,10 +4077,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 54360
+          "fishingHours": 54422
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4120,7 +4120,7 @@
           "fishingHours": 5836
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4160,7 +4160,7 @@
           "fishingHours": 84
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4200,7 +4200,7 @@
           "fishingHours": 1185
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4240,7 +4240,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4280,7 +4280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4320,7 +4320,7 @@
           "fishingHours": 1
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4360,7 +4360,7 @@
           "fishingHours": 224
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4368,7 +4368,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 4486
+        "fishingHours": 4496
       },
       "historical": {
         "year": 2022,
@@ -4397,10 +4397,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 4486
+          "fishingHours": 4496
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4440,7 +4440,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4480,7 +4480,7 @@
           "fishingHours": 35
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4520,7 +4520,7 @@
           "fishingHours": 404
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4528,7 +4528,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 4282
+        "fishingHours": 4283
       },
       "historical": {
         "year": 2022,
@@ -4557,10 +4557,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 4282
+          "fishingHours": 4283
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4600,7 +4600,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4640,7 +4640,7 @@
           "fishingHours": 1
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4680,7 +4680,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4720,7 +4720,7 @@
           "fishingHours": 47
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4760,7 +4760,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4800,7 +4800,7 @@
           "fishingHours": 19
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4840,7 +4840,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4880,7 +4880,7 @@
           "fishingHours": 38
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4920,7 +4920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -4960,7 +4960,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5000,7 +5000,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5008,7 +5008,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 741
+        "fishingHours": 745
       },
       "historical": {
         "year": 2022,
@@ -5037,10 +5037,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 741
+          "fishingHours": 745
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5080,7 +5080,7 @@
           "fishingHours": 1599
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5088,7 +5088,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1006
+        "fishingHours": 1009
       },
       "historical": {
         "year": 2022,
@@ -5117,10 +5117,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1006
+          "fishingHours": 1009
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5160,7 +5160,7 @@
           "fishingHours": 258
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5200,7 +5200,7 @@
           "fishingHours": 1521
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5208,7 +5208,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 14171
+        "fishingHours": 14187
       },
       "historical": {
         "year": 2022,
@@ -5237,10 +5237,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 14171
+          "fishingHours": 14187
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5280,7 +5280,7 @@
           "fishingHours": 48
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5320,7 +5320,7 @@
           "fishingHours": 4
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5360,7 +5360,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5400,7 +5400,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5440,7 +5440,7 @@
           "fishingHours": 701
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5480,7 +5480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5488,7 +5488,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 43417
+        "fishingHours": 43597
       },
       "historical": {
         "year": 2022,
@@ -5517,10 +5517,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 43417
+          "fishingHours": 43597
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5560,7 +5560,7 @@
           "fishingHours": 36
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5600,7 +5600,7 @@
           "fishingHours": 38
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5640,7 +5640,7 @@
           "fishingHours": 264
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5680,7 +5680,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5720,7 +5720,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5760,7 +5760,7 @@
           "fishingHours": 4
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5800,7 +5800,7 @@
           "fishingHours": 357
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5840,7 +5840,7 @@
           "fishingHours": 22
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5880,7 +5880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5920,7 +5920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -5960,7 +5960,7 @@
           "fishingHours": 2
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6000,7 +6000,7 @@
           "fishingHours": 1
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6040,7 +6040,7 @@
           "fishingHours": 63
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6080,7 +6080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6120,7 +6120,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6160,7 +6160,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6200,7 +6200,7 @@
           "fishingHours": 7
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6240,7 +6240,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6280,7 +6280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6320,7 +6320,7 @@
           "fishingHours": 24
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6328,7 +6328,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 172873
+        "fishingHours": 173649
       },
       "historical": {
         "year": 2022,
@@ -6357,10 +6357,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 172873
+          "fishingHours": 173649
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6368,7 +6368,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 41639
+        "fishingHours": 41722
       },
       "historical": {
         "year": 2022,
@@ -6397,10 +6397,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 41639
+          "fishingHours": 41722
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6440,7 +6440,7 @@
           "fishingHours": 29
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6480,7 +6480,7 @@
           "fishingHours": 1209
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6520,7 +6520,7 @@
           "fishingHours": 3056
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6560,7 +6560,7 @@
           "fishingHours": 595
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6600,7 +6600,7 @@
           "fishingHours": 38
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6640,7 +6640,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6680,7 +6680,7 @@
           "fishingHours": 1091
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6720,7 +6720,7 @@
           "fishingHours": 2067
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6760,7 +6760,7 @@
           "fishingHours": 96
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6800,7 +6800,7 @@
           "fishingHours": 1121
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6808,7 +6808,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 5663
+        "fishingHours": 5670
       },
       "historical": {
         "year": 2022,
@@ -6837,10 +6837,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 5663
+          "fishingHours": 5670
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6848,7 +6848,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 4514
+        "fishingHours": 4528
       },
       "historical": {
         "year": 2022,
@@ -6877,10 +6877,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 4514
+          "fishingHours": 4528
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6888,7 +6888,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8912
+        "fishingHours": 8915
       },
       "historical": {
         "year": 2022,
@@ -6917,10 +6917,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8912
+          "fishingHours": 8915
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6960,7 +6960,7 @@
           "fishingHours": 6792
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -6968,7 +6968,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8069
+        "fishingHours": 8078
       },
       "historical": {
         "year": 2022,
@@ -6997,10 +6997,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8069
+          "fishingHours": 8078
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7008,7 +7008,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 101598
+        "fishingHours": 102096
       },
       "historical": {
         "year": 2022,
@@ -7037,10 +7037,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 101598
+          "fishingHours": 102096
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7080,7 +7080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7120,7 +7120,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7160,7 +7160,7 @@
           "fishingHours": 1614
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7168,7 +7168,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1182
+        "fishingHours": 1186
       },
       "historical": {
         "year": 2022,
@@ -7197,10 +7197,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1182
+          "fishingHours": 1186
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7208,7 +7208,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1500
+        "fishingHours": 1501
       },
       "historical": {
         "year": 2022,
@@ -7237,10 +7237,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1500
+          "fishingHours": 1501
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7280,7 +7280,7 @@
           "fishingHours": 25086
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7320,7 +7320,7 @@
           "fishingHours": 269
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7328,7 +7328,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 14820
+        "fishingHours": 14856
       },
       "historical": {
         "year": 2022,
@@ -7357,10 +7357,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 14820
+          "fishingHours": 14856
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7400,7 +7400,7 @@
           "fishingHours": 175
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7408,7 +7408,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 706
+        "fishingHours": 708
       },
       "historical": {
         "year": 2022,
@@ -7437,10 +7437,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 706
+          "fishingHours": 708
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7480,7 +7480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7520,7 +7520,7 @@
           "fishingHours": 235
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7560,7 +7560,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7600,7 +7600,7 @@
           "fishingHours": 3
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7608,7 +7608,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1975
+        "fishingHours": 1983
       },
       "historical": {
         "year": 2022,
@@ -7637,10 +7637,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1975
+          "fishingHours": 1983
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7648,7 +7648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1446
+        "fishingHours": 1448
       },
       "historical": {
         "year": 2022,
@@ -7677,10 +7677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1446
+          "fishingHours": 1448
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7720,7 +7720,7 @@
           "fishingHours": 261
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7760,7 +7760,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7800,7 +7800,7 @@
           "fishingHours": 2900
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7840,7 +7840,7 @@
           "fishingHours": 859
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7880,7 +7880,7 @@
           "fishingHours": 26
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7920,7 +7920,7 @@
           "fishingHours": 6
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -7960,7 +7960,7 @@
           "fishingHours": 121
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8000,7 +8000,7 @@
           "fishingHours": 110
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8040,7 +8040,7 @@
           "fishingHours": 2088
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8048,7 +8048,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 62431
+        "fishingHours": 62515
       },
       "historical": {
         "year": 2022,
@@ -8077,10 +8077,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 62431
+          "fishingHours": 62515
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8120,7 +8120,7 @@
           "fishingHours": 51
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8160,7 +8160,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8200,7 +8200,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8240,7 +8240,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8280,7 +8280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8320,7 +8320,7 @@
           "fishingHours": 56
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8328,7 +8328,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 2345
+        "fishingHours": 2358
       },
       "historical": {
         "year": 2022,
@@ -8357,10 +8357,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 2345
+          "fishingHours": 2358
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8400,7 +8400,7 @@
           "fishingHours": 16
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8440,7 +8440,7 @@
           "fishingHours": 148
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8448,7 +8448,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 14976
+        "fishingHours": 14992
       },
       "historical": {
         "year": 2022,
@@ -8477,10 +8477,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 14976
+          "fishingHours": 14992
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8520,7 +8520,7 @@
           "fishingHours": 12325
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8560,7 +8560,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8600,7 +8600,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8608,7 +8608,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8802
+        "fishingHours": 8812
       },
       "historical": {
         "year": 2022,
@@ -8637,10 +8637,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8802
+          "fishingHours": 8812
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8648,7 +8648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1397
+        "fishingHours": 1398
       },
       "historical": {
         "year": 2022,
@@ -8677,10 +8677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1397
+          "fishingHours": 1398
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8688,7 +8688,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 22239
+        "fishingHours": 22326
       },
       "historical": {
         "year": 2022,
@@ -8717,10 +8717,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 22239
+          "fishingHours": 22326
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8728,7 +8728,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8111
+        "fishingHours": 8159
       },
       "historical": {
         "year": 2022,
@@ -8757,10 +8757,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8111
+          "fishingHours": 8159
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8800,7 +8800,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8840,7 +8840,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8880,7 +8880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8920,7 +8920,7 @@
           "fishingHours": 16
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -8960,7 +8960,7 @@
           "fishingHours": 855
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9000,7 +9000,7 @@
           "fishingHours": 6
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9040,7 +9040,7 @@
           "fishingHours": 970
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9080,7 +9080,7 @@
           "fishingHours": 441
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9120,7 +9120,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9160,7 +9160,7 @@
           "fishingHours": 45
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9200,7 +9200,7 @@
           "fishingHours": 4101
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9240,7 +9240,7 @@
           "fishingHours": 689
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9280,7 +9280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9320,7 +9320,7 @@
           "fishingHours": 5058
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9328,7 +9328,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 21368
+        "fishingHours": 21370
       },
       "historical": {
         "year": 2022,
@@ -9357,10 +9357,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 21368
+          "fishingHours": 21370
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9368,7 +9368,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 31933
+        "fishingHours": 31962
       },
       "historical": {
         "year": 2022,
@@ -9397,10 +9397,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 31933
+          "fishingHours": 31962
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9408,7 +9408,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8534
+        "fishingHours": 8562
       },
       "historical": {
         "year": 2022,
@@ -9437,10 +9437,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8534
+          "fishingHours": 8562
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9480,7 +9480,7 @@
           "fishingHours": 9
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9488,7 +9488,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 748
+        "fishingHours": 752
       },
       "historical": {
         "year": 2022,
@@ -9517,10 +9517,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 748
+          "fishingHours": 752
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9528,7 +9528,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 11846
+        "fishingHours": 11880
       },
       "historical": {
         "year": 2022,
@@ -9557,10 +9557,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 11846
+          "fishingHours": 11880
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9568,7 +9568,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 59700
+        "fishingHours": 59757
       },
       "historical": {
         "year": 2022,
@@ -9597,10 +9597,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 59700
+          "fishingHours": 59757
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9640,7 +9640,7 @@
           "fishingHours": 1150
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9680,7 +9680,7 @@
           "fishingHours": 1154
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9720,7 +9720,7 @@
           "fishingHours": 11
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9760,7 +9760,7 @@
           "fishingHours": 1547
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9800,7 +9800,7 @@
           "fishingHours": 480
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9808,7 +9808,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 33784
+        "fishingHours": 33873
       },
       "historical": {
         "year": 2022,
@@ -9837,10 +9837,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 33784
+          "fishingHours": 33873
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9848,7 +9848,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 4891
+        "fishingHours": 4909
       },
       "historical": {
         "year": 2022,
@@ -9877,10 +9877,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 4891
+          "fishingHours": 4909
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9920,7 +9920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -9960,7 +9960,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10000,7 +10000,7 @@
           "fishingHours": 1857
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10008,7 +10008,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 17118
+        "fishingHours": 17157
       },
       "historical": {
         "year": 2022,
@@ -10037,10 +10037,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 17118
+          "fishingHours": 17157
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10080,7 +10080,7 @@
           "fishingHours": 7125
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10088,7 +10088,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 29382
+        "fishingHours": 29435
       },
       "historical": {
         "year": 2022,
@@ -10117,10 +10117,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 29382
+          "fishingHours": 29435
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10128,7 +10128,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 16816
+        "fishingHours": 16878
       },
       "historical": {
         "year": 2022,
@@ -10157,10 +10157,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 16816
+          "fishingHours": 16878
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10200,7 +10200,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10240,7 +10240,7 @@
           "fishingHours": 145
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10280,7 +10280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10288,7 +10288,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 56344
+        "fishingHours": 56704
       },
       "historical": {
         "year": 2022,
@@ -10317,10 +10317,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 56344
+          "fishingHours": 56704
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10360,7 +10360,7 @@
           "fishingHours": 337
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10400,7 +10400,7 @@
           "fishingHours": 994
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10440,7 +10440,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10480,7 +10480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10520,7 +10520,7 @@
           "fishingHours": 111
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10560,7 +10560,7 @@
           "fishingHours": 33
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10600,7 +10600,7 @@
           "fishingHours": 186
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10608,7 +10608,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 129
+        "fishingHours": 132
       },
       "historical": {
         "year": 2022,
@@ -10637,10 +10637,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 129
+          "fishingHours": 132
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10648,7 +10648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 489
+        "fishingHours": 492
       },
       "historical": {
         "year": 2022,
@@ -10677,10 +10677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 489
+          "fishingHours": 492
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10720,7 +10720,7 @@
           "fishingHours": 231
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10728,7 +10728,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 93173
+        "fishingHours": 93472
       },
       "historical": {
         "year": 2022,
@@ -10757,10 +10757,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 93173
+          "fishingHours": 93472
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10768,7 +10768,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 229341
+        "fishingHours": 230345
       },
       "historical": {
         "year": 2022,
@@ -10797,10 +10797,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 229341
+          "fishingHours": 230345
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10840,7 +10840,7 @@
           "fishingHours": 254
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10880,7 +10880,7 @@
           "fishingHours": 110
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10920,7 +10920,7 @@
           "fishingHours": 207
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10928,7 +10928,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 22743
+        "fishingHours": 22792
       },
       "historical": {
         "year": 2022,
@@ -10957,10 +10957,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 22743
+          "fishingHours": 22792
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -10968,7 +10968,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 42473
+        "fishingHours": 42530
       },
       "historical": {
         "year": 2022,
@@ -10997,10 +10997,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 42473
+          "fishingHours": 42530
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11040,7 +11040,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11080,7 +11080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11088,7 +11088,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 806
+        "fishingHours": 810
       },
       "historical": {
         "year": 2022,
@@ -11117,10 +11117,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 806
+          "fishingHours": 810
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11128,7 +11128,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 34009
+        "fishingHours": 34081
       },
       "historical": {
         "year": 2022,
@@ -11157,10 +11157,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 34009
+          "fishingHours": 34081
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11200,7 +11200,7 @@
           "fishingHours": 14167
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11240,7 +11240,7 @@
           "fishingHours": 7
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11280,7 +11280,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11320,7 +11320,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11360,7 +11360,7 @@
           "fishingHours": 2269
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11400,7 +11400,7 @@
           "fishingHours": 156
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11408,7 +11408,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 40542
+        "fishingHours": 40880
       },
       "historical": {
         "year": 2022,
@@ -11437,10 +11437,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 40542
+          "fishingHours": 40880
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11448,7 +11448,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 36824
+        "fishingHours": 37045
       },
       "historical": {
         "year": 2022,
@@ -11477,10 +11477,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 36824
+          "fishingHours": 37045
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11520,7 +11520,7 @@
           "fishingHours": 172
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11528,7 +11528,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 3988
+        "fishingHours": 3990
       },
       "historical": {
         "year": 2022,
@@ -11557,10 +11557,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 3988
+          "fishingHours": 3990
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11568,7 +11568,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 29803
+        "fishingHours": 29817
       },
       "historical": {
         "year": 2022,
@@ -11597,10 +11597,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 29803
+          "fishingHours": 29817
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11640,7 +11640,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11648,7 +11648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 3962
+        "fishingHours": 3964
       },
       "historical": {
         "year": 2022,
@@ -11677,10 +11677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 3962
+          "fishingHours": 3964
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11720,7 +11720,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11728,7 +11728,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 9026
+        "fishingHours": 9027
       },
       "historical": {
         "year": 2022,
@@ -11757,10 +11757,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 9026
+          "fishingHours": 9027
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11800,7 +11800,7 @@
           "fishingHours": 3892
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11808,7 +11808,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 8738
+        "fishingHours": 8745
       },
       "historical": {
         "year": 2022,
@@ -11837,10 +11837,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 8738
+          "fishingHours": 8745
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11880,7 +11880,7 @@
           "fishingHours": 1860
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11920,7 +11920,7 @@
           "fishingHours": 141
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -11960,7 +11960,7 @@
           "fishingHours": 14561
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12000,7 +12000,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12040,7 +12040,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12080,7 +12080,7 @@
           "fishingHours": 316
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12120,7 +12120,7 @@
           "fishingHours": 2646
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12128,7 +12128,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 60757
+        "fishingHours": 61167
       },
       "historical": {
         "year": 2022,
@@ -12157,10 +12157,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 60757
+          "fishingHours": 61167
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12168,7 +12168,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 22509
+        "fishingHours": 22587
       },
       "historical": {
         "year": 2022,
@@ -12197,10 +12197,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 22509
+          "fishingHours": 22587
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12240,7 +12240,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12280,7 +12280,7 @@
           "fishingHours": 3420
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12320,7 +12320,7 @@
           "fishingHours": 52
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12360,7 +12360,7 @@
           "fishingHours": 17496
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12400,7 +12400,7 @@
           "fishingHours": 376
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12408,7 +12408,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 22
+        "fishingHours": 23
       },
       "historical": {
         "year": 2022,
@@ -12437,10 +12437,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 22
+          "fishingHours": 23
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12480,7 +12480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12520,7 +12520,7 @@
           "fishingHours": 142
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12560,7 +12560,7 @@
           "fishingHours": 16
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12600,7 +12600,7 @@
           "fishingHours": 211
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12640,7 +12640,7 @@
           "fishingHours": 46
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12680,7 +12680,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12720,7 +12720,7 @@
           "fishingHours": 1836
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12760,7 +12760,7 @@
           "fishingHours": 2602
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12768,7 +12768,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 3610
+        "fishingHours": 3617
       },
       "historical": {
         "year": 2022,
@@ -12797,10 +12797,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 3610
+          "fishingHours": 3617
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12840,7 +12840,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12880,7 +12880,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12920,7 +12920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -12960,7 +12960,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13000,7 +13000,7 @@
           "fishingHours": 1120
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13040,7 +13040,7 @@
           "fishingHours": 567
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13080,7 +13080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13120,7 +13120,7 @@
           "fishingHours": 181
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13160,7 +13160,7 @@
           "fishingHours": 622
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13168,7 +13168,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 2731
+        "fishingHours": 2733
       },
       "historical": {
         "year": 2022,
@@ -13197,10 +13197,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 2731
+          "fishingHours": 2733
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13240,7 +13240,7 @@
           "fishingHours": 831
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13280,7 +13280,7 @@
           "fishingHours": 5
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13320,7 +13320,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13328,7 +13328,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 16667
+        "fishingHours": 16763
       },
       "historical": {
         "year": 2022,
@@ -13357,10 +13357,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 16667
+          "fishingHours": 16763
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13368,7 +13368,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 23190
+        "fishingHours": 23292
       },
       "historical": {
         "year": 2022,
@@ -13397,10 +13397,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 23190
+          "fishingHours": 23292
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13408,7 +13408,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 13701
+        "fishingHours": 13718
       },
       "historical": {
         "year": 2022,
@@ -13437,10 +13437,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 13701
+          "fishingHours": 13718
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13448,7 +13448,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 16940
+        "fishingHours": 16944
       },
       "historical": {
         "year": 2022,
@@ -13477,10 +13477,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 16940
+          "fishingHours": 16944
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13520,7 +13520,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13528,7 +13528,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 1520
+        "fishingHours": 1526
       },
       "historical": {
         "year": 2022,
@@ -13557,10 +13557,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 1520
+          "fishingHours": 1526
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13568,7 +13568,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 32760
+        "fishingHours": 32788
       },
       "historical": {
         "year": 2022,
@@ -13597,10 +13597,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 32760
+          "fishingHours": 32788
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13640,7 +13640,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13648,7 +13648,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 49878
+        "fishingHours": 49927
       },
       "historical": {
         "year": 2022,
@@ -13677,10 +13677,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 49878
+          "fishingHours": 49927
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13688,7 +13688,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 3363
+        "fishingHours": 3367
       },
       "historical": {
         "year": 2022,
@@ -13717,10 +13717,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 3363
+          "fishingHours": 3367
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13760,7 +13760,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13800,7 +13800,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13840,7 +13840,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13880,7 +13880,7 @@
           "fishingHours": 207
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13920,7 +13920,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -13928,7 +13928,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 345339
+        "fishingHours": 347067
       },
       "historical": {
         "year": 2022,
@@ -13957,10 +13957,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 345339
+          "fishingHours": 347067
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14000,7 +14000,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14040,7 +14040,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14080,7 +14080,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14120,7 +14120,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14160,7 +14160,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14168,7 +14168,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 47025
+        "fishingHours": 47341
       },
       "historical": {
         "year": 2022,
@@ -14197,10 +14197,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 47025
+          "fishingHours": 47341
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14208,7 +14208,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 30211
+        "fishingHours": 30309
       },
       "historical": {
         "year": 2022,
@@ -14237,10 +14237,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 30211
+          "fishingHours": 30309
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14248,7 +14248,7 @@
       "radiusKm": 50,
       "current": {
         "year": 2026,
-        "fishingHours": 28146
+        "fishingHours": 28170
       },
       "historical": {
         "year": 2022,
@@ -14277,10 +14277,10 @@
         },
         {
           "year": 2026,
-          "fishingHours": 28146
+          "fishingHours": 28170
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14320,7 +14320,7 @@
           "fishingHours": 82
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14360,7 +14360,7 @@
           "fishingHours": 75
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14400,7 +14400,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14440,7 +14440,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14480,7 +14480,7 @@
           "fishingHours": 0
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14520,7 +14520,7 @@
           "fishingHours": 413
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     },
     {
@@ -14560,7 +14560,7 @@
           "fishingHours": 87
         }
       ],
-      "fetchedAt": "2027-01-01T15:26:49.280Z",
+      "fetchedAt": "2027-01-02T14:07:58.028Z",
       "source": "global-fishing-watch"
     }
   ]
